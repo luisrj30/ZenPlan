@@ -1,0 +1,7 @@
+{
+  "name": "ZenPlan",
+  "description": "A high-performance daily planner and habit tracker with AI-driven routine optimization and advanced productivity insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
